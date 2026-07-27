@@ -30,6 +30,7 @@ AI资源工具导航站收录 / Find all the best AI directories
 ## AI工具收录导航
 | 名称 | 描述 | DR | MV |
 |------|------|------|------|
+| [Next AI Tools Directory](https://nextvibeai.uk/) | 精选AI工具目录 | 46 | 6000 |
 | [Magicbox](https://magicbox.tools) | AI工具和资源的聚合平台 | 71 | 6000 |
 | [AI Best Tools](https://aibest.tools/) | 精选AI工具目录 | 46 | 6000 |
 | [Best AI Tools Directory](https://www.bestaitoolsforthat.com/) | 精选AI工具目录 | 31 |  |
